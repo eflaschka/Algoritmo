@@ -2,7 +2,7 @@
 
 Ejercicios de la materia **Programación I** (primer año), resueltos en dos lenguajes:
 
-- **Lenguaje C**: 30 algoritmos, una librería propia de utilidades y una presentación
+- **Lenguaje C**: 32 algoritmos, una librería propia de utilidades y una presentación
   de complejidad algorítmica.
 - **Lenguaje Pascal**: 40 ejercicios, cada uno con su código y su diagrama de flujo.
 
@@ -13,7 +13,7 @@ Lenguaje C/
   <n> <Nombre>/<Nombre>.c
   Librerias/utils.c, utils.h    (pantalla, banners, pausas)
   Librerias/mates.c, mates.h    (PI, bisiesto, minimo, maximo, promedio)
-  Complejidad Algoritmica/      (búsqueda lineal, binaria y bitónica)
+  Complejidad Algoritmica/      (búsqueda binaria y bitónica)
 
 Lenguaje Pascal/
   Diagrama Ejercicios/<n>/<Nombre>.pas, <Nombre>.dia
@@ -53,13 +53,15 @@ Lenguaje Pascal/
 | 28 | Menú de conversión de temperaturas | `28 Temperatura/Temperatura.c` |
 | 29 | Cajero automático (login, saldo, extracción, depósito) | `29 Cajero/Cajero.c` |
 | 30 | Calculadora con menú y subprogramas | `30 Calculadora/Calculadora.c` |
+| 31 | Conversor de divisas (pesos, dólares y reales) | `31 Divisas/Divisas.c` |
+| 32 | Conversión de kilómetros a millas | `32 Millas/Millas.c` |
 
 ### Complejidad algorítmica
 
 `Complejidad Algoritmica/Complejidad.c` es un programa con menú que muestra la
-búsqueda binaria (iterativa y recursiva) y la búsqueda en un arreglo bitónico,
-con traza y número de comparaciones. La tabla final usa la búsqueda lineal como
-referencia de crecimiento (con 10.000 datos, 10.000 comparaciones contra 14).
+búsqueda binaria iterativa y la búsqueda en un arreglo bitónico, con traza y
+número de comparaciones. La tabla final compara el crecimiento de las dos
+(con 10.000 datos, 14 comparaciones contra 28).
 
 ### Compilar
 
