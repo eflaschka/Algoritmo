@@ -2,7 +2,7 @@
 
 Ejercicios de la materia **Programación I** (primer año), resueltos en dos lenguajes:
 
-- **Lenguaje C**: 32 algoritmos, una librería propia de utilidades y una presentación
+- **Lenguaje C**: 35 algoritmos, una librería propia de utilidades y una presentación
   de complejidad algorítmica.
 - **Lenguaje Pascal**: 40 ejercicios, cada uno con su código y su diagrama de flujo.
 
@@ -55,6 +55,9 @@ Lenguaje Pascal/
 | 30 | Calculadora con menú y subprogramas | `30 Calculadora/Calculadora.c` |
 | 31 | Conversor de divisas (pesos, dólares y reales) | `31 Divisas/Divisas.c` |
 | 32 | Conversión de kilómetros a millas | `32 Millas/Millas.c` |
+| 33 | Tabla de funciones trigonométricas | `33 Trigonometria/Trigonometria.c` |
+| 34 | Diez edades en orden inverso | `34 Edades/Edades.c` |
+| 35 | Aleatorios ordenados ascendente y descendente | `35 Aleatorios/Aleatorios.c` |
 
 ### Complejidad algorítmica
 
@@ -73,6 +76,14 @@ gcc Astros.c ../Librerias/utils.c -Wall -o Astros.exe
 
 cd "Lenguaje C/13 Bisiestos"
 gcc Bisiestos.c ../Librerias/utils.c ../Librerias/mates.c -Wall -o Bisiestos.exe
+```
+
+El ejercicio 33 usa `<math.h>` (`sin`, `cos`, `tan`). Con MinGW compila sin `-lm`;
+si tu compilador lo pide, agregá `-lm` al final:
+
+```
+cd "Lenguaje C/33 Trigonometria"
+gcc Trigonometria.c ../Librerias/utils.c -Wall -Wextra -o Trigonometria.exe
 ```
 
 ## Lenguaje Pascal
