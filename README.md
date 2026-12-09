@@ -2,7 +2,7 @@
 
 Ejercicios de la materia **Programación I** (primer año), resueltos en dos lenguajes:
 
-- **Lenguaje C**: 35 algoritmos, una librería propia de utilidades y una presentación
+- **Lenguaje C**: 40 algoritmos, una librería propia de utilidades y una presentación
   de complejidad algorítmica.
 - **Lenguaje Pascal**: 40 ejercicios, cada uno con su código y su diagrama de flujo.
 
@@ -58,6 +58,11 @@ Lenguaje Pascal/
 | 33 | Tabla de funciones trigonométricas | `33 Trigonometria/Trigonometria.c` |
 | 34 | Diez edades en orden inverso | `34 Edades/Edades.c` |
 | 35 | Aleatorios ordenados ascendente y descendente | `35 Aleatorios/Aleatorios.c` |
+| 36 | Insertar un elemento en una posición indicada | `36 Insercion/Insercion.c` |
+| 37 | Alumnos ordenados por mayor promedio | `37 Alumnos/Alumnos.c` |
+| 38 | Cuadrado de las posiciones pares de 30 números | `38 Cuadrados/Cuadrados.c` |
+| 39 | Posiciones impares de 50 números, en forma decreciente | `39 Impares Decrecientes/ImparesDecrecientes.c` |
+| 40 | Igual al 39, sin los valores entre 25 y 30 | `40 Impares Filtrados/ImparesFiltrados.c` |
 
 ### Complejidad algorítmica
 
