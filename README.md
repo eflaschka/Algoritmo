@@ -2,7 +2,7 @@
 
 Ejercicios de la materia **Programación I** (primer año), resueltos en dos lenguajes:
 
-- **Lenguaje C**: 45 algoritmos, una librería propia de utilidades y una presentación
+- **Lenguaje C**: 52 algoritmos, una librería propia de utilidades y una presentación
   de complejidad algorítmica.
 - **Lenguaje Pascal**: 40 ejercicios, cada uno con su código y su diagrama de flujo.
 
@@ -68,6 +68,13 @@ Lenguaje Pascal/
 | 43 | Búsqueda de una clave, cortando al encontrarla | `43 Buscar Clave/BuscarClave.c` |
 | 44 | Matriz con la suma de fila + columna | `44 Suma Indices/SumaIndices.c` |
 | 45 | Suma de dos matrices | `45 Suma Matrices/SumaMatrices.c` |
+| 46 | Longitud de una cadena y cadena rebatida | `46 Cadenas/Cadenas.c` |
+| 47 | Comparación de dos cadenas con `strcmp` | `47 Comparar Cadenas/CompararCadenas.c` |
+| 48 | Concatenar nombre y apellido | `48 Concatenar/Concatenar.c` |
+| 49 | Máximo de los primeros n elementos | `49 Maximo Vector/MaximoVector.c` |
+| 50 | Matriz simétrica respecto de la diagonal | `50 Matriz Simetrica/MatrizSimetrica.c` |
+| 51 | Suma y máximo de 10 enteros | `51 Suma y Maximo/SumaYMaximo.c` |
+| 52 | Ordenar e imprimir una lista de reales | `52 Ordenar Reales/OrdenarReales.c` |
 
 ### Complejidad algorítmica
 
