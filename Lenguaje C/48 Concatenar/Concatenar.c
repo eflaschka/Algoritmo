@@ -1,9 +1,9 @@
-// Ejercicio 48 - Concatenar
+//Ejercicio 48 - Concatenar
 #include <stdio.h>
 #include <string.h>
 #include "../Librerias/utils.h"
 
-// Longitud maxima del nombre y del apellido, y del texto final.
+//Longitud maxima del nombre y del apellido, y del texto final.
 #define TAM 50
 #define TAM_COMPLETO (TAM * 2 + 2)
 

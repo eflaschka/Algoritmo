@@ -1,8 +1,8 @@
-// Ejercicio 44 - Suma de indices
+//Ejercicio 44 - Suma de indices
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Dimensiones maximas de la matriz.
+//Dimensiones maximas de la matriz.
 #define MAX_FILAS 10
 #define MAX_COLUMNAS 10
 

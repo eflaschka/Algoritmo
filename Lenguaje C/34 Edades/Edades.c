@@ -1,8 +1,8 @@
-// Ejercicio 34 - Edades
+//Ejercicio 34 - Edades
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Cantidad de edades que se van a pedir.
+//Cantidad de edades que se van a pedir.
 #define TAM 10
 #define EDAD_MINIMA 0
 #define EDAD_MAXIMA 120

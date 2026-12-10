@@ -1,9 +1,9 @@
-// Ejercicio 47 - Comparar Cadenas
+//Ejercicio 47 - Comparar Cadenas
 #include <stdio.h>
 #include <string.h>
 #include "../Librerias/utils.h"
 
-// Longitud maxima de cada cadena.
+//Longitud maxima de cada cadena.
 #define TAM 100
 
 //Procedimiento encargado de quitar el salto de linea que agrega fgets.

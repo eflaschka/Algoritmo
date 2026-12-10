@@ -1,8 +1,8 @@
-// Ejercicio 41 - Multiplos de 5
+//Ejercicio 41 - Multiplos de 5
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Cantidad de numeros que se registran.
+//Cantidad de numeros que se registran.
 #define TAM 50
 
 //Procedimiento encargado de pedir los numeros y guardarlos en el arreglo.

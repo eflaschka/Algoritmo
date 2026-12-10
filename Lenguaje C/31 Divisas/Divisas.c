@@ -1,8 +1,8 @@
-// Ejercicio 31 - Divisas
+//Ejercicio 31 - Divisas
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Cotizaciones de ejemplo: 1 dolar = 1000 pesos, 1 real = 180 pesos.
+//Cotizaciones de ejemplo: 1 dolar = 1000 pesos, 1 real = 180 pesos.
 #define PESOS_POR_DOLAR 1000.0
 #define PESOS_POR_REAL 180.0
 #define REALES_POR_DOLAR (PESOS_POR_DOLAR / PESOS_POR_REAL)

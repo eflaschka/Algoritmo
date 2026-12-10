@@ -1,8 +1,8 @@
-// Ejercicio 39 - Impares Decrecientes
+//Ejercicio 39 - Impares Decrecientes
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Cantidad de numeros que se registran y maximo de posiciones impares.
+//Cantidad de numeros que se registran y maximo de posiciones impares.
 #define TAM 50
 #define MAX_IMPARES 25
 

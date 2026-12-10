@@ -1,8 +1,8 @@
-// Ejercicio 51 - Suma y Maximo
+//Ejercicio 51 - Suma y Maximo
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Cantidad de numeros que se registran.
+//Cantidad de numeros que se registran.
 #define TAM 10
 
 //Procedimiento encargado de pedir los numeros y guardarlos en el arreglo.
@@ -46,17 +46,17 @@ return suma;
 }
 
 //Funcion encargada de devolver el mayor valor del arreglo.
-int maximo(const int numeros[], int tam) {
+int mayor(const int numeros[], int tam) {
 int i;
-int mayor = numeros[0];
+int mayorValor = numeros[0];
 
 for (i = 1; i < tam; i++) {
-    if (numeros[i] > mayor) {
-        mayor = numeros[i];
+    if (numeros[i] > mayorValor) {
+        mayorValor = numeros[i];
     }
 }
 
-return mayor;
+return mayorValor;
 }
 
 int main() {
@@ -76,7 +76,7 @@ if (cantidad == 0) {
 }
 else {
     printf("Suma:   %d\n", sumaArreglo(numeros, cantidad));
-    printf("Maximo: %d\n", maximo(numeros, cantidad));
+    printf("Maximo: %d\n", mayor(numeros, cantidad));
 }
 
 mostrarSeparador('-', 55);

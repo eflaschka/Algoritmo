@@ -1,9 +1,9 @@
-// Ejercicio 42 - Estadistica
+//Ejercicio 42 - Estadistica
 #include <stdio.h>
 #include <math.h>
 #include "../Librerias/utils.h"
 
-// Maxima cantidad de valores del vector.
+//Maxima cantidad de valores del vector.
 #define TAM 50
 
 //Procedimiento encargado de pedir los numeros y guardarlos en el arreglo.
@@ -35,31 +35,31 @@ return tam;
 }
 
 //Funcion encargada de devolver el mayor valor del arreglo.
-int maximo(const int numeros[], int tam) {
+int mayor(const int numeros[], int tam) {
 int i;
-int mayor = numeros[0];
+int mayorValor = numeros[0];
 
 for (i = 1; i < tam; i++) {
-    if (numeros[i] > mayor) {
-        mayor = numeros[i];
+    if (numeros[i] > mayorValor) {
+        mayorValor = numeros[i];
     }
 }
 
-return mayor;
+return mayorValor;
 }
 
 //Funcion encargada de devolver el menor valor del arreglo.
-int minimo(const int numeros[], int tam) {
+int menor(const int numeros[], int tam) {
 int i;
-int menor = numeros[0];
+int menorValor = numeros[0];
 
 for (i = 1; i < tam; i++) {
-    if (numeros[i] < menor) {
-        menor = numeros[i];
+    if (numeros[i] < menorValor) {
+        menorValor = numeros[i];
     }
 }
 
-return menor;
+return menorValor;
 }
 
 //Funcion encargada de calcular la media de los valores.
@@ -119,8 +119,8 @@ else {
     else {
         promedio = media(numeros, leidos);
 
-        printf("%14s %10d\n", "Maximo:", maximo(numeros, leidos));
-        printf("%14s %10d\n", "Minimo:", minimo(numeros, leidos));
+        printf("%14s %10d\n", "Maximo:", mayor(numeros, leidos));
+        printf("%14s %10d\n", "Minimo:", menor(numeros, leidos));
         printf("%14s %10.2f\n", "Media:", promedio);
         printf("%14s %10.2f\n", "Desv. tipica:", desviacionTipica(numeros, leidos));
         printf("%14s %10d\n", "Cantidad:", leidos);

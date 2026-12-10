@@ -1,8 +1,8 @@
-// Ejercicio 45 - Suma de matrices
+//Ejercicio 45 - Suma de matrices
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Dimensiones maximas de las matrices.
+//Dimensiones maximas de las matrices.
 #define MAX 10
 
 //Procedimiento encargado de pedir los valores de una matriz.

@@ -1,8 +1,8 @@
-// Ejercicio 32 - Millas
+//Ejercicio 32 - Millas
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Un kilometro equivale a 0.621371 millas.
+//Un kilometro equivale a 0.621371 millas.
 #define MILLAS_POR_KILOMETRO 0.621371
 
 //Funcion encargada de convertir kilometros a millas.

@@ -1,8 +1,8 @@
-// Ejercicio 49 - Maximo Vector
+//Ejercicio 49 - Maximo Vector
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Maxima cantidad de elementos del arreglo.
+//Maxima cantidad de elementos del arreglo.
 #define TAM 50
 
 //Procedimiento encargado de pedir los numeros y guardarlos en el arreglo.

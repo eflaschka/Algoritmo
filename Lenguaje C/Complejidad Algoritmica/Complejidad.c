@@ -8,7 +8,7 @@
 //Arreglo ordenado de menor a mayor (para la busqueda binaria)
 int ordenado[TAM_ORDENADO] = {2, 5, 8, 12, 16, 21, 25, 30, 34, 40};
 
-// Arreglo bitonico: sube hasta 28 (posicion 6) y despues baja
+//Arreglo bitonico: sube hasta 28 (posicion 6) y despues baja
 int bitonico[TAM_BITONICO] = {1, 3, 6, 10, 15, 21, 28, 24, 18, 11, 5, 2};
 
 //Arreglo grande para medir el crecimiento de las comparaciones

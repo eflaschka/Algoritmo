@@ -1,9 +1,9 @@
-// Ejercicio 37 - Alumnos
+//Ejercicio 37 - Alumnos
 #include <stdio.h>
 #include <string.h>
 #include "../Librerias/utils.h"
 
-// Cantidad maxima de alumnos y largo maximo del nombre.
+//Cantidad maxima de alumnos y largo maximo del nombre.
 #define TAM 10
 #define LARGO_NOMBRE 30
 

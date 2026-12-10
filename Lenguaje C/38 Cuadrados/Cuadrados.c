@@ -1,8 +1,8 @@
-// Ejercicio 38 - Cuadrados
+//Ejercicio 38 - Cuadrados
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Cantidad de numeros que se registran.
+//Cantidad de numeros que se registran.
 #define TAM 30
 
 //Procedimiento encargado de pedir los numeros y guardarlos en el arreglo.

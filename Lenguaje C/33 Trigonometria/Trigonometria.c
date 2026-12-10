@@ -1,12 +1,12 @@
-// Ejercicio 33 - Trigonometria
+//Ejercicio 33 - Trigonometria
 #include <stdio.h>
 #include <math.h>
 #include "../Librerias/utils.h"
 
-// Valor de PI con precision de double.
+//Valor de PI con precision de double.
 #define PI 3.14159265358979323846
 
-// Maxima cantidad de angulos: de 0 a 360 con paso 1.
+//Maxima cantidad de angulos: de 0 a 360 con paso 1.
 #define MAX_ANGULOS 361
 
 //Funcion encargada de convertir grados a radianes.

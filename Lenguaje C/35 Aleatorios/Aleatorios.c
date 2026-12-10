@@ -1,13 +1,13 @@
-// Ejercicio 35 - Aleatorios
+//Ejercicio 35 - Aleatorios
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
 #include "../Librerias/utils.h"
 
-// Cantidad de numeros que se generan.
+//Cantidad de numeros que se generan.
 #define TAM 10
 
-// Rango de los numeros aleatorios.
+//Rango de los numeros aleatorios.
 #define MINIMO 1
 #define MAXIMO 100
 

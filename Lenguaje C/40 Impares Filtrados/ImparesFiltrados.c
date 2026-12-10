@@ -1,12 +1,12 @@
-// Ejercicio 40 - Impares Filtrados
+//Ejercicio 40 - Impares Filtrados
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Cantidad de numeros que se registran y maximo de posiciones impares.
+//Cantidad de numeros que se registran y maximo de posiciones impares.
 #define TAM 50
 #define MAX_IMPARES 25
 
-// Intervalo que se deja afuera: los valores entre 25 y 30 inclusive.
+//Intervalo que se deja afuera: los valores entre 25 y 30 inclusive.
 #define LIMITE_INFERIOR 25
 #define LIMITE_SUPERIOR 30
 

@@ -1,8 +1,8 @@
-// Ejercicio 36 - Insercion
+//Ejercicio 36 - Insercion
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Capacidad maxima del arreglo.
+//Capacidad maxima del arreglo.
 #define TAM 20
 
 //Procedimiento encargado de mostrar el menu.

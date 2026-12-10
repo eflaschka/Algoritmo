@@ -1,8 +1,8 @@
-// Ejercicio 43 - Buscar clave
+//Ejercicio 43 - Buscar clave
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Maxima cantidad de posiciones del arreglo.
+//Maxima cantidad de posiciones del arreglo.
 #define TAM 50
 
 //Procedimiento encargado de pedir los numeros y guardarlos en el arreglo.

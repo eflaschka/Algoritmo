@@ -1,8 +1,8 @@
-// Ejercicio 50 - Matriz Simetrica
+//Ejercicio 50 - Matriz Simetrica
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Dimension maxima de la matriz.
+//Dimension maxima de la matriz.
 #define MAX 10
 
 //Procedimiento encargado de pedir los valores de la matriz.

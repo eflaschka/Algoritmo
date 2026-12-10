@@ -1,8 +1,8 @@
-// Ejercicio 46 - Cadenas
+//Ejercicio 46 - Cadenas
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Longitud maxima de la cadena.
+//Longitud maxima de la cadena.
 #define TAM 100
 
 //Procedimiento encargado de quitar el salto de linea que agrega fgets.

@@ -1,8 +1,8 @@
-// Ejercicio 52 - Ordenar Reales
+//Ejercicio 52 - Ordenar Reales
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-// Maxima cantidad de numeros reales.
+//Maxima cantidad de numeros reales.
 #define TAM 50
 
 //Procedimiento encargado de pedir los numeros reales y guardarlos en el arreglo.
