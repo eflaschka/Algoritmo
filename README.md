@@ -2,7 +2,7 @@
 
 Ejercicios de la materia **Programación I** (primer año), resueltos en dos lenguajes:
 
-- **Lenguaje C**: 40 algoritmos, una librería propia de utilidades y una presentación
+- **Lenguaje C**: 45 algoritmos, una librería propia de utilidades y una presentación
   de complejidad algorítmica.
 - **Lenguaje Pascal**: 40 ejercicios, cada uno con su código y su diagrama de flujo.
 
@@ -63,6 +63,11 @@ Lenguaje Pascal/
 | 38 | Cuadrado de las posiciones pares de 30 números | `38 Cuadrados/Cuadrados.c` |
 | 39 | Posiciones impares de 50 números, en forma decreciente | `39 Impares Decrecientes/ImparesDecrecientes.c` |
 | 40 | Igual al 39, sin los valores entre 25 y 30 | `40 Impares Filtrados/ImparesFiltrados.c` |
+| 41 | Múltiplos de 5 en 50 números | `41 Multiplos/Multiplos.c` |
+| 42 | Máximo, mínimo, media y desviación típica | `42 Estadistica/Estadistica.c` |
+| 43 | Búsqueda de una clave, cortando al encontrarla | `43 Buscar Clave/BuscarClave.c` |
+| 44 | Matriz con la suma de fila + columna | `44 Suma Indices/SumaIndices.c` |
+| 45 | Suma de dos matrices | `45 Suma Matrices/SumaMatrices.c` |
 
 ### Complejidad algorítmica
 
@@ -83,8 +88,8 @@ cd "Lenguaje C/13 Bisiestos"
 gcc Bisiestos.c ../Librerias/utils.c ../Librerias/mates.c -Wall -o Bisiestos.exe
 ```
 
-El ejercicio 33 usa `<math.h>` (`sin`, `cos`, `tan`). Con MinGW compila sin `-lm`;
-si tu compilador lo pide, agregá `-lm` al final:
+El ejercicio 33 usa `<math.h>` (`sin`, `cos`, `tan`) y el 42 también (`sqrt`).
+Con MinGW compilan sin `-lm`; si tu compilador lo pide, agregá `-lm` al final:
 
 ```
 cd "Lenguaje C/33 Trigonometria"
