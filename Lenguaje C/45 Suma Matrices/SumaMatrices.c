@@ -1,4 +1,3 @@
-//Ejercicio 45 - Suma de matrices
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

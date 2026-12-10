@@ -1,4 +1,3 @@
-/* Ejercicio 30 - Calculadora */
 #include <stdio.h>
 #include <ctype.h>
 #include "../Librerias/utils.h"

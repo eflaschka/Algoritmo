@@ -1,4 +1,3 @@
-//Ejercicio 33 - Trigonometria
 #include <stdio.h>
 #include <math.h>
 #include "../Librerias/utils.h"

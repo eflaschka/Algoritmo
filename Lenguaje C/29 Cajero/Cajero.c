@@ -1,4 +1,3 @@
-/* Ejercicio 29 - Cajero */
 #include <stdio.h>
 #include <string.h>
 #include "../Librerias/utils.h"

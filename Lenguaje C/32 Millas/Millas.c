@@ -1,4 +1,3 @@
-//Ejercicio 32 - Millas
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

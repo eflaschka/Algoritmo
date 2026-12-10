@@ -1,4 +1,3 @@
-//Ejercicio 50 - Matriz Simetrica
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

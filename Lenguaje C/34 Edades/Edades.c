@@ -1,4 +1,3 @@
-//Ejercicio 34 - Edades
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

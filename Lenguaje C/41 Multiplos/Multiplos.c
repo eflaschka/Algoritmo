@@ -1,4 +1,3 @@
-//Ejercicio 41 - Multiplos de 5
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

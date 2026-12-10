@@ -1,5 +1,3 @@
-/* Ejercicio 02 - ParImpar */
-
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

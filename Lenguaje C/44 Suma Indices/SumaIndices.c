@@ -1,4 +1,3 @@
-//Ejercicio 44 - Suma de indices
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

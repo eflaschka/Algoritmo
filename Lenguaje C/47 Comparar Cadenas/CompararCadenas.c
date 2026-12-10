@@ -1,4 +1,3 @@
-//Ejercicio 47 - Comparar Cadenas
 #include <stdio.h>
 #include <string.h>
 #include "../Librerias/utils.h"

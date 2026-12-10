@@ -1,4 +1,3 @@
-//Ejercicio 46 - Cadenas
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

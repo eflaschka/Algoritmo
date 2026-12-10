@@ -1,4 +1,3 @@
-//Ejercicio 31 - Divisas
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

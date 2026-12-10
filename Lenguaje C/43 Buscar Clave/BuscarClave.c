@@ -1,4 +1,3 @@
-//Ejercicio 43 - Buscar clave
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

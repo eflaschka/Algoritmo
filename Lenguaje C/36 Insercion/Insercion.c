@@ -1,4 +1,3 @@
-//Ejercicio 36 - Insercion
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

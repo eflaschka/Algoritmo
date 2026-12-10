@@ -1,4 +1,3 @@
-//Ejercicio 49 - Maximo Vector
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

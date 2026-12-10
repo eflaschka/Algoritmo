@@ -1,4 +1,3 @@
-//Ejercicio 39 - Impares Decrecientes
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

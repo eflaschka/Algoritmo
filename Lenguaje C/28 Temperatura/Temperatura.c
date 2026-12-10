@@ -1,4 +1,3 @@
-/* Ejercicio 28 - Temperatura */
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

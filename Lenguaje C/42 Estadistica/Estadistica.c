@@ -1,4 +1,3 @@
-//Ejercicio 42 - Estadistica
 #include <stdio.h>
 #include <math.h>
 #include "../Librerias/utils.h"

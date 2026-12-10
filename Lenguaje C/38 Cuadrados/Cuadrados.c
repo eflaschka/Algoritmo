@@ -1,4 +1,3 @@
-//Ejercicio 38 - Cuadrados
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

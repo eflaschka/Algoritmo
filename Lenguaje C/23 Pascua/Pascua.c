@@ -1,9 +1,7 @@
-/* Ejercicio 23 - Pascua */
-
 #include <stdio.h>
 #include "../Librerias/utils.h"
 
-/* Los datos 24 y 5 de la formula son validos para estos anios. */
+//Los datos 24 y 5 de la formula son validos para estos anios.
 #define ANIO_MIN 1900
 #define ANIO_MAX 2099
 

@@ -1,4 +1,3 @@
-//Ejercicio 40 - Impares Filtrados
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

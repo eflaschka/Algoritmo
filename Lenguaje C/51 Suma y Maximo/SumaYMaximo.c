@@ -1,4 +1,3 @@
-//Ejercicio 51 - Suma y Maximo
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

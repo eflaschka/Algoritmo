@@ -1,4 +1,3 @@
-//Ejercicio 52 - Ordenar Reales
 #include <stdio.h>
 #include "../Librerias/utils.h"
 

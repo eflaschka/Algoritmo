@@ -1,4 +1,3 @@
-//Ejercicio 37 - Alumnos
 #include <stdio.h>
 #include <string.h>
 #include "../Librerias/utils.h"
